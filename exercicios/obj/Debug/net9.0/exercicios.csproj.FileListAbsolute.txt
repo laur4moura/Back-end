@@ -1,0 +1,14 @@
+C:\Users\54000450816\Desktop\back-end\exercicios\obj\Debug\net9.0\exercicios.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\54000450816\Desktop\back-end\exercicios\obj\Debug\net9.0\exercicios.AssemblyInfoInputs.cache
+C:\Users\54000450816\Desktop\back-end\exercicios\obj\Debug\net9.0\exercicios.AssemblyInfo.cs
+C:\Users\54000450816\Desktop\back-end\exercicios\obj\Debug\net9.0\exercicios.csproj.CoreCompileInputs.cache
+C:\Users\54000450816\Desktop\back-end\exercicios\bin\Debug\net9.0\exercicios.exe
+C:\Users\54000450816\Desktop\back-end\exercicios\bin\Debug\net9.0\exercicios.deps.json
+C:\Users\54000450816\Desktop\back-end\exercicios\bin\Debug\net9.0\exercicios.runtimeconfig.json
+C:\Users\54000450816\Desktop\back-end\exercicios\bin\Debug\net9.0\exercicios.dll
+C:\Users\54000450816\Desktop\back-end\exercicios\bin\Debug\net9.0\exercicios.pdb
+C:\Users\54000450816\Desktop\back-end\exercicios\obj\Debug\net9.0\exercicios.dll
+C:\Users\54000450816\Desktop\back-end\exercicios\obj\Debug\net9.0\refint\exercicios.dll
+C:\Users\54000450816\Desktop\back-end\exercicios\obj\Debug\net9.0\exercicios.pdb
+C:\Users\54000450816\Desktop\back-end\exercicios\obj\Debug\net9.0\exercicios.genruntimeconfig.cache
+C:\Users\54000450816\Desktop\back-end\exercicios\obj\Debug\net9.0\ref\exercicios.dll
